@@ -1,0 +1,118 @@
+{
+  "hero": {
+    "eyebrow": [
+      "2028 届",
+      "寻找全栈与前端方向实习"
+    ],
+    "claim": "把想法做成能上线、能维护的完整产品。",
+    "lede": "山东大学计算机科学与技术专业本科生，全栈开发方向。主力是 Vue 3 + TypeScript + Node.js，习惯把一个想法从数据模型、接口设计一路做到前端交互和部署上线，也喜欢把重复的工作抽成组件和工具。",
+    "actions": [
+      {
+        "label": "查看项目",
+        "href": "projects.html",
+        "variant": "primary",
+        "arrow": true
+      },
+      {
+        "label": "邮件联系",
+        "href": "mailto:1146459152@qq.com",
+        "variant": "ghost"
+      },
+      {
+        "label": "GitHub ↗",
+        "href": "https://github.com/meeluu",
+        "variant": "ghost"
+      }
+    ],
+    "meta": [
+      {
+        "label": "学校",
+        "value": "山东大学"
+      },
+      {
+        "label": "专业",
+        "value": "计算机科学与技术 · 本科 · 2024 级"
+      },
+      {
+        "label": "城市",
+        "value": "中国 · 青岛"
+      },
+      {
+        "label": "状态",
+        "value": "可实习 / 参加秋招"
+      }
+    ]
+  },
+  "dossier": {
+    "head": [
+      "档案 · Dossier",
+      "2026.12"
+    ],
+    "blocks": [
+      {
+        "label": "专业定位",
+        "value": "全栈开发：Vue 3 + TypeScript + Node.js，从数据模型与接口到前端交互与部署。"
+      },
+      {
+        "label": "就业方向",
+        "value": "全栈 / 前端工程 / AI 应用开发，也接受后端与平台工程岗位。"
+      },
+      {
+        "label": "核心亮点",
+        "list": [
+          "智慧课程平台：Vue 3 + Vite 8 + Node/SQLite 的课程项目推进平台，8 个页面、60 个测试文件（团队项目，我负责后端与集成）。",
+          "vue-ios-carousel：零依赖的 Vue 3 轮播组件，MIT 开源，附中英文文档与在线 Demo。",
+          "Later：Windows 本地定时助手，把图文消息定时投递回已有的 AI 对话。"
+        ]
+      }
+    ]
+  },
+  "index": {
+    "index": "目录 / Index",
+    "title": "往下看",
+    "lede": "每块内容单独一页，想看什么点什么。",
+    "entries": [
+      {
+        "no": "01",
+        "title": "技术技能",
+        "text": "4 组 20 项：Vue 3、TypeScript、Node.js、Vite、Vitest、SQLite……每项注明在哪个项目里用过。",
+        "href": "skills.html"
+      },
+      {
+        "no": "02",
+        "title": "项目作品",
+        "text": "3 个开源项目：智慧课程平台、vue-ios-carousel、Later，都写清了背景、职责与成果。",
+        "href": "projects.html"
+      },
+      {
+        "no": "03",
+        "title": "实践经历",
+        "text": "3 段实践记录：1 个团队项目与 2 个独立开源项目，角色边界写清楚。",
+        "href": "experience.html"
+      },
+      {
+        "no": "04",
+        "title": "博客与笔记",
+        "text": "计划中的栏目：实现笔记与踩坑记录，目前还没有公开内容。",
+        "href": "notes.html"
+      }
+    ],
+    "cta": {
+      "eyebrow": "05 · 联系",
+      "title": "有实习机会或合作想法？",
+      "text": "邮件最可靠，一般两天内回复。",
+      "actions": [
+        {
+          "label": "联系方式",
+          "href": "contact.html",
+          "variant": "primary"
+        },
+        {
+          "label": "写邮件",
+          "href": "mailto:1146459152@qq.com",
+          "variant": "ghost"
+        }
+      ]
+    }
+  }
+}

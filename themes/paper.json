@@ -1,0 +1,41 @@
+{
+  "id": "paper",
+  "name": "Paper",
+  "nameZh": "纸面",
+  "order": 99,
+  "index": "—",
+  "altitude": "editorial",
+  "meta": [
+    "暖纸面",
+    "墨色",
+    "朱红批注"
+  ],
+  "stops": [
+    "#FBF7F0",
+    "#FDF8F2",
+    "#FBF5EE",
+    "#F5F0E8"
+  ],
+  "angle": 180,
+  "mode": "light",
+  "accent": "#D14300",
+  "cool": "#09687F",
+  "tokens": {
+    "--paper": "#FAF7F1",
+    "--paper-raised": "#FEFCF9",
+    "--paper-sunken": "#F1EDE5",
+    "--ink": "#181D27",
+    "--ink-2": "#424853",
+    "--ink-3": "#535862",
+    "--line": "#DBD7CF",
+    "--line-strong": "#BCB7AC",
+    "--line-control": "#8C8579",
+    "--accent": "#D14300",
+    "--accent-ink": "#A42500",
+    "--accent-wash": "#FFE5D8",
+    "--cool": "#09687F",
+    "--cool-wash": "#DDEFF5",
+    "--ok": "#007E46",
+    "--on-ink": "#FAF7F1"
+  }
+}

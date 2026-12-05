@@ -1,0 +1,21 @@
+{
+  "id": "sunrise",
+  "name": "Sunrise",
+  "nameZh": "日出",
+  "order": 1,
+  "index": "01/10",
+  "altitude": "0 m",
+  "meta": [
+    "18 °C",
+    "1 atm",
+    "100% air"
+  ],
+  "stops": [
+    "#FEE2CE",
+    "#FDD2C7",
+    "#FCA3A4",
+    "#E78DA5"
+  ],
+  "angle": 180,
+  "mode": "light"
+}

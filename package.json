@@ -1,0 +1,15 @@
+{
+  "name": "altitude",
+  "version": "1.0.0",
+  "private": true,
+  "description": "零依赖的个人网站框架：内容写在 JSON 里，配色是 4 个渐变节点，构建时自动推导设计令牌并校验对比度。",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node build.mjs --serve"
+  },
+  "license": "MIT"
+}

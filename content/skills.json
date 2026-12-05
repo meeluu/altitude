@@ -1,0 +1,133 @@
+{
+  "head": {
+    "index": "01 / Skills",
+    "title": "技术技能",
+    "lede": "只写实际用过的技术，每项都注明在哪个项目里用过，方便判断深度。"
+  },
+  "groups": [
+    {
+      "id": "lang",
+      "title": "编程语言",
+      "items": [
+        {
+          "name": "TypeScript",
+          "level": 3,
+          "note": "主力语言：课程平台与轮播组件都用它写，类型覆盖到接口契约。"
+        },
+        {
+          "name": "JavaScript",
+          "level": 3,
+          "note": "Node 服务、CLI 对接脚本与浏览器端交互。"
+        },
+        {
+          "name": "HTML / CSS",
+          "level": 3,
+          "note": "语义化结构、色彩令牌、响应式布局与动效降级。"
+        },
+        {
+          "name": "SQL",
+          "level": 2,
+          "note": "SQLite 建表、查询与数据迁移。"
+        }
+      ]
+    },
+    {
+      "id": "fw",
+      "title": "框架与库",
+      "items": [
+        {
+          "name": "Vue 3",
+          "level": 3,
+          "note": "组合式 API 与单文件组件；三个公开项目里两个以它为主。"
+        },
+        {
+          "name": "Node.js",
+          "level": 3,
+          "note": "ESM 服务端、本地 SQLite 存储与命令行对接。"
+        },
+        {
+          "name": "Pinia / Vue Router",
+          "level": 2,
+          "note": "状态分层与 hash 路由设计（一页一件事）。"
+        },
+        {
+          "name": "Vite",
+          "level": 2,
+          "note": "开发与生产构建、环境变量与产物部署。"
+        },
+        {
+          "name": "Vitest",
+          "level": 2,
+          "note": "组件与逻辑单测、集成测试与回归用例。"
+        },
+        {
+          "name": "SQLite",
+          "level": 2,
+          "note": "本地工具与云端服务两种场景的数据存储。"
+        }
+      ]
+    },
+    {
+      "id": "eng",
+      "title": "工程与交付",
+      "items": [
+        {
+          "name": "Git / GitHub",
+          "level": 3,
+          "note": "分支、PR、代码评审与开源发布流程。"
+        },
+        {
+          "name": "类型检查与代码规范",
+          "level": 2,
+          "note": "vue-tsc、ESLint、Prettier 组成提交前检查。"
+        },
+        {
+          "name": "测试策略",
+          "level": 2,
+          "note": "单测、集成测试与 XSS 回归；测试失败时不靠改弱断言过关。"
+        },
+        {
+          "name": "接口契约与文档",
+          "level": 2,
+          "note": "先定字段与错误码再写实现，文档与代码同步维护。"
+        },
+        {
+          "name": "部署与运维",
+          "level": 2,
+          "note": "Linux 服务器、systemd 服务、静态托管与域名配置。"
+        },
+        {
+          "name": "可访问性与动效",
+          "level": 2,
+          "note": "键盘可达、焦点可见、尊重 reduced-motion。"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI 应用与数据",
+      "items": [
+        {
+          "name": "LLM 接口集成",
+          "level": 2,
+          "note": "建议与聊天接口；模型不可用时按服务端规则兜底，并逐条标注来源。"
+        },
+        {
+          "name": "文献检索集成",
+          "level": 2,
+          "note": "OpenAlex 真实检索，只返回真实条目，不生成链接。"
+        },
+        {
+          "name": "提示词与规则设计",
+          "level": 2,
+          "note": "把「为什么现在做」「完成标志」写进建议结构，而不是直接给答案。"
+        },
+        {
+          "name": "会话与状态管理",
+          "level": 2,
+          "note": "Cookie 会话跨设备登录与 localStorage 本地模式的双轨设计。"
+        }
+      ]
+    }
+  ]
+}

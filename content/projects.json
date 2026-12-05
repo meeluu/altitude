@@ -1,0 +1,146 @@
+{
+  "head": {
+    "index": "02 / Projects",
+    "title": "项目作品",
+    "lede": "全部来自 GitHub 公开仓库，每张卡片写清背景、我的职责、技术要点与可核验的成果。"
+  },
+  "filters": [
+    "全栈",
+    "组件",
+    "工具"
+  ],
+  "items": [
+    {
+      "index": "P-01",
+      "badge": "精选",
+      "ticks": true,
+      "tags": [
+        "全栈"
+      ],
+      "title": "智慧课程平台 · AI 项目顾问",
+      "summary": "以项目当前状态为核心的课程项目推进平台：AI 顾问按阶段给出 1–3 步建议，学生认领步骤、提交证据，里程碑随之更新。",
+      "specs": [
+        {
+          "label": "背景",
+          "value": "《大数据分析实践》课程项目：学生不知道「下一步该做什么」，教师也难以跟踪进度。"
+        },
+        {
+          "label": "职责",
+          "value": "团队项目（4 位贡献者）。我负责后端服务、接口契约与集成联调，提交量最大。"
+        },
+        {
+          "label": "技术要点",
+          "chips": [
+            "Vue 3",
+            "TypeScript",
+            "Vite 8",
+            "Pinia",
+            "Node.js",
+            "SQLite",
+            "OpenAlex",
+            "Vitest"
+          ]
+        },
+        {
+          "label": "成果",
+          "value": "8 个路由页面；前端 60 个测试文件（含 XSS 回归与 UI 测试）；云端（账号 + SQLite + Cookie 会话）与本地（localStorage）双模式。"
+        }
+      ],
+      "links": [
+        {
+          "label": "源码",
+          "href": "https://github.com/meeluu/Smart-Course-Platform"
+        },
+        {
+          "label": "README",
+          "href": "https://github.com/meeluu/Smart-Course-Platform#readme"
+        }
+      ]
+    },
+    {
+      "index": "P-02",
+      "tags": [
+        "组件"
+      ],
+      "title": "vue-ios-carousel",
+      "summary": "Vue 3 的 iOS 风格封面轮播组件：当前卡片居中放大，两侧缩小、变暗、失焦模糊；零第三方依赖，单文件复制即用。",
+      "specs": [
+        {
+          "label": "背景",
+          "value": "需要 App Store 风格的卡片轮播效果，但现成轮播库体积大、样式难定制。"
+        },
+        {
+          "label": "职责",
+          "value": "独立设计与实现，并撰写中英文文档与在线 Demo。"
+        },
+        {
+          "label": "技术要点",
+          "chips": [
+            "Vue 3",
+            "单文件组件",
+            "拖拽惯性",
+            "CSS 模糊与过渡",
+            "零依赖"
+          ]
+        },
+        {
+          "label": "成果",
+          "value": "以 MIT 许可开源；提供中英双语文档与在线 Demo；对 Vue 的版本要求仅 ≥ 3.4。"
+        }
+      ],
+      "links": [
+        {
+          "label": "源码",
+          "href": "https://github.com/meeluu/vue-ios-carousel"
+        },
+        {
+          "label": "在线 Demo",
+          "href": "https://samoyeai.com/#/detail/p1"
+        }
+      ]
+    },
+    {
+      "index": "P-03",
+      "tags": [
+        "工具"
+      ],
+      "title": "Later · 给已有对话定时发提示词",
+      "summary": "Windows 本地定时助手：选中 Codex 或腾讯 WorkBuddy 的已有对话，写好提示词或贴截图，到点把文字和图片作为同一条消息发回原对话。",
+      "specs": [
+        {
+          "label": "背景",
+          "value": "AI 助手的额度凌晨才刷新，白天想好的下一步只能等到刷新后再手动发。"
+        },
+        {
+          "label": "职责",
+          "value": "独立设计与实现，包括本地服务、网页面板、两个应用的命令行对接与测试。"
+        },
+        {
+          "label": "技术要点",
+          "chips": [
+            "Node.js 22",
+            "零依赖",
+            "SQLite",
+            "CLI 对接",
+            "图文队列",
+            "node:test"
+          ]
+        },
+        {
+          "label": "成果",
+          "value": "支持 PNG / JPEG / WebP（最多 4 张，单张 ≤ 4 MiB）；计划与历史记录存本地 SQLite，面板只监听本机地址；测试覆盖计划管理、对话匹配与调度恢复。"
+        }
+      ],
+      "links": [
+        {
+          "label": "源码",
+          "href": "https://github.com/meeluu/later-codex-scheduler"
+        },
+        {
+          "label": "安装手册",
+          "href": "https://github.com/meeluu/later-codex-scheduler/blob/main/docs/INSTALL.md"
+        }
+      ]
+    }
+  ]
+}

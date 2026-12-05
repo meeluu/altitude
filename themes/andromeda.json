@@ -1,0 +1,21 @@
+{
+  "id": "andromeda",
+  "name": "Andromeda",
+  "nameZh": "仙女座星系",
+  "order": 7,
+  "index": "09/10",
+  "altitude": "2.5 Mly",
+  "meta": [
+    "M31",
+    "1.7 stars",
+    "galaxy"
+  ],
+  "stops": [
+    "#283167",
+    "#19234F",
+    "#0A1845",
+    "#061242"
+  ],
+  "angle": 180,
+  "mode": "dark"
+}

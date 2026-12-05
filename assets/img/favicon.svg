@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="站点图标">
+  <rect width="32" height="32" rx="5" fill="#1b1e25" />
+  <path d="M21 9v9a5 5 0 0 1-5 5h-5" fill="none" stroke="#f6f3ee" stroke-width="3" stroke-linecap="square" />
+  <rect x="9" y="9" width="5" height="5" fill="#d4512c" />
+</svg>

@@ -1,0 +1,78 @@
+{
+  "siteUrl": "https://me.xinxian-music.xyz",
+  "lang": "zh-CN",
+  "defaultTheme": "sunrise",
+  "profile": {
+    "name": "姜厚禄",
+    "nameEn": "Jiang Houlu",
+    "initials": "JHL",
+    "brandSub": "CS · 2028",
+    "school": "山东大学",
+    "major": "计算机科学与技术",
+    "degree": "本科 · 2024 级",
+    "gradYear": "2028 届",
+    "city": "中国 · 青岛",
+    "status": "可实习 / 参加秋招",
+    "email": "1146459152@qq.com",
+    "jobTitle": "计算机科学与技术专业本科生",
+    "knowsAbout": [
+      "全栈开发",
+      "Vue 3",
+      "TypeScript",
+      "Node.js",
+      "人机交互"
+    ]
+  },
+  "nav": [
+    {
+      "key": "home",
+      "label": "首页",
+      "href": "index.html"
+    },
+    {
+      "key": "skills",
+      "label": "技能",
+      "href": "skills.html"
+    },
+    {
+      "key": "projects",
+      "label": "项目",
+      "href": "projects.html"
+    },
+    {
+      "key": "experience",
+      "label": "经历",
+      "href": "experience.html"
+    },
+    {
+      "key": "notes",
+      "label": "笔记",
+      "href": "notes.html"
+    },
+    {
+      "key": "contact",
+      "label": "联系",
+      "href": "contact.html"
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "handle": "@meeluu",
+      "href": "https://github.com/meeluu"
+    }
+  ],
+  "footer": {
+    "note": "内容整理自 GitHub 公开仓库 github.com/meeluu；如需补充或更正，欢迎邮件联系。",
+    "year": "2026",
+    "colophon": "零构建 · 无第三方脚本 · 字体自托管"
+  },
+  "seo": {
+    "title": "姜厚禄 · 计算机科学与技术",
+    "description": "姜厚禄，山东大学计算机科学与技术专业本科生，全栈开发方向（Vue 3 + TypeScript + Node.js）。这里有技能清单、开源项目、实践经历与联系方式。",
+    "ogTitle": "姜厚禄 · 计算机科学与技术",
+    "ogDescription": "山东大学计算机科学与技术专业本科生，全栈开发方向。开源项目、实践经历与联系方式。",
+    "ogImage": "assets/img/og.png",
+    "ogImageAlt": "姜厚禄 · 计算机科学与技术 · 山东大学"
+  }
+}

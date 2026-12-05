@@ -1,0 +1,21 @@
+{
+  "id": "karman-line",
+  "name": "Kármán Line",
+  "nameZh": "卡门线",
+  "order": 4,
+  "index": "05/10",
+  "altitude": "100 km",
+  "meta": [
+    "-90 °C",
+    "0 atm",
+    "aurora"
+  ],
+  "stops": [
+    "#21569E",
+    "#174A8D",
+    "#123E82",
+    "#0D306F"
+  ],
+  "angle": 180,
+  "mode": "dark"
+}

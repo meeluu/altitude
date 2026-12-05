@@ -1,0 +1,26 @@
+{
+  "head": {
+    "index": "04 / Notes",
+    "title": "博客与笔记",
+    "lede": "这里放你的笔记列表：实现记录、踩坑总结、读书摘抄都可以。"
+  },
+  "empty": "还没有公开的笔记。",
+  "items": [
+    {
+      "slug": "hello-notes",
+      "title": "示例笔记：这里支持哪些 Markdown",
+      "date": "2026-12-05",
+      "tags": ["示例", "Markdown"],
+      "summary": "演示笔记页支持的语法：标题、列表、代码块、引用与行内格式。把这篇换成你自己的内容即可。",
+      "bodyFile": "notes/hello-notes.md"
+    },
+    {
+      "slug": "draft-example",
+      "title": "撰写中的笔记",
+      "date": "2026-12-06",
+      "tags": ["示例"],
+      "summary": "标记为 draft 的条目不会生成文章页，只在列表里显示为「撰写中」。",
+      "draft": true
+    }
+  ]
+}

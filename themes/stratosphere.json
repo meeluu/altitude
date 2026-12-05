@@ -1,0 +1,21 @@
+{
+  "id": "stratosphere",
+  "name": "Stratosphere",
+  "nameZh": "平流层",
+  "order": 3,
+  "index": "04/10",
+  "altitude": "50 km",
+  "meta": [
+    "-2 °C",
+    "0.001 atm",
+    "0.1% air"
+  ],
+  "stops": [
+    "#6F96F0",
+    "#628DEC",
+    "#626ACE",
+    "#4854B7"
+  ],
+  "angle": 180,
+  "mode": "light"
+}

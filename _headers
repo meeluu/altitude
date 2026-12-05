@@ -1,0 +1,23 @@
+# Cloudflare Pages 缓存与安全响应头
+# 说明：改样式或脚本后如果访客仍是旧版，把对应文件后面加 ?v=2 即可强制刷新。
+
+# 字体：内容极少改动，缓存一年
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000
+
+# 样式与脚本：改动频繁，缓存 1 小时并要求重新验证
+/assets/css/*
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/assets/js/*
+  Cache-Control: public, max-age=3600, must-revalidate
+
+# 图片（分享图、图标）：缓存一天
+/assets/img/*
+  Cache-Control: public, max-age=86400
+
+# 全站安全响应头
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN

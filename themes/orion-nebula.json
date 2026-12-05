@@ -1,0 +1,21 @@
+{
+  "id": "orion-nebula",
+  "name": "Orion Nebula",
+  "nameZh": "猎户座星云",
+  "order": 6,
+  "index": "08/10",
+  "altitude": "1,344 ly",
+  "meta": [
+    "M42",
+    "24 ly wide",
+    "nursery"
+  ],
+  "stops": [
+    "#5C3976",
+    "#4E2F6A",
+    "#2A1E56",
+    "#1D164D"
+  ],
+  "angle": 180,
+  "mode": "dark"
+}
