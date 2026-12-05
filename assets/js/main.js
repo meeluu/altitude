@@ -40,21 +40,14 @@
     });
 
     if (option) {
-      var meta = option.querySelector(".sky-option__meta");
-      var name = option.querySelector(".sky-option__name");
-      var index = doc.querySelector("[data-sky-index]");
-      var altitude = doc.querySelector("[data-sky-altitude]");
-      var skyName = doc.querySelector("[data-sky-name]");
-
-      if (meta && index && altitude) {
-        var parts = meta.textContent.split("·").map(function (t) {
-          return t.trim();
-        });
-        index.textContent = parts[0] || "";
-        altitude.textContent = parts[1] || "";
-      }
-      if (name && skyName) {
-        skyName.textContent = (name.firstChild || name).textContent.trim();
+      var readout = doc.querySelector(".altitude");
+      if (readout) {
+        var index = readout.querySelector("[data-sky-index]");
+        var altitude = readout.querySelector("[data-sky-altitude]");
+        var skyName = readout.querySelector("[data-sky-name]");
+        if (index) index.textContent = option.getAttribute("data-sky-index") || "";
+        if (altitude) altitude.textContent = option.getAttribute("data-sky-altitude") || "";
+        if (skyName) skyName.textContent = option.getAttribute("data-sky-name") || "";
       }
     }
 

@@ -5,11 +5,6 @@
   "order": 2,
   "index": "02/10",
   "altitude": "2 km",
-  "meta": [
-    "5 °C",
-    "0.78 atm",
-    "80% air"
-  ],
   "stops": [
     "#B7E3FB",
     "#A8E9FD",

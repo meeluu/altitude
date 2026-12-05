@@ -1854,12 +1854,6 @@ samp,
   border-radius: var(--radius-sm);
 }
 
-.sky-option__text {
-  display: grid;
-  gap: 2px;
-  min-width: 0;
-}
-
 .sky-option__name {
   font-size: var(--text-base);
   font-weight: 600;
@@ -1869,12 +1863,6 @@ samp,
   margin-inline-start: var(--space-sm);
   font-size: var(--text-sm);
   font-weight: 400;
-  color: var(--ink-3);
-}
-
-.sky-option__meta {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
   color: var(--ink-3);
 }
 

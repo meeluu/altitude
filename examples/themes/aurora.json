@@ -5,8 +5,12 @@
   "order": 50,
   "index": "—",
   "altitude": "custom",
-  "meta": ["自定义主题示例", "4 个节点", "light"],
-  "stops": ["#E6F7F1", "#BFE9DC", "#8FD3C7", "#5FB6B0"],
+  "stops": [
+    "#E6F7F1",
+    "#BFE9DC",
+    "#8FD3C7",
+    "#5FB6B0"
+  ],
   "angle": 180,
   "mode": "light"
 }

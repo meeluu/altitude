@@ -5,11 +5,6 @@
   "order": 4,
   "index": "05/10",
   "altitude": "100 km",
-  "meta": [
-    "-90 °C",
-    "0 atm",
-    "aurora"
-  ],
   "stops": [
     "#21569E",
     "#174A8D",

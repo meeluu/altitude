@@ -102,7 +102,6 @@ deploy.ps1                构建 + 上传 Cloudflare Pages
   "order": 50,
   "index": "—",
   "altitude": "custom",
-  "meta": ["自定义主题"],
   "stops": ["#E6F7F1", "#BFE9DC", "#8FD3C7", "#5FB6B0"],
   "angle": 180,
   "mode": "light"
@@ -119,7 +118,7 @@ deploy.ps1                构建 + 上传 Cloudflare Pages
 | `mode` | 是 | `light` 或 `dark`，决定页面底色往白还是往黑收 |
 | `accent` / `cool` | 否 | 指定强调色 / 次强调色（默认从节点里挑彩度最高的） |
 | `tokens` | 否 | 覆盖个别令牌，例如 `{"--paper": "#FAF7F1"}` |
-| `order` / `index` / `altitude` / `meta` | 否 | 配色面板里的排序与显示文字 |
+| `order` / `index` / `altitude` | 否 | 配色面板里的排序，以及首屏高度读数显示的文字 |
 
 ### 内置的 8 套
 

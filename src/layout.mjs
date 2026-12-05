@@ -175,20 +175,19 @@ ${drawer}
 function renderSkyDialog({ themes, defaultTheme }) {
   const options = themes
     .map((t) => {
-      const meta = [t.index, t.altitude, ...(t.meta || [])].filter(Boolean).join(" · ");
       return `          <button
             class="sky-option"
             type="button"
             data-sky-option="${esc(t.id)}"
+            data-sky-index="${esc(t.index || "")}"
+            data-sky-altitude="${esc(t.altitude || "")}"
+            data-sky-name="${esc(t.name)}"
             aria-pressed="${t.id === defaultTheme ? "true" : "false"}"
           >
             <span class="sky-option__swatch" style="background: ${skyGradient(t)}" aria-hidden="true"></span>
-            <span class="sky-option__text">
-              <span class="sky-option__name">${esc(t.name)}${
-                t.nameZh ? `<span class="sky-option__zh">${esc(t.nameZh)}</span>` : ""
-              }</span>
-              <span class="sky-option__meta">${esc(meta)}</span>
-            </span>
+            <span class="sky-option__name">${esc(t.name)}${
+              t.nameZh ? `<span class="sky-option__zh">${esc(t.nameZh)}</span>` : ""
+            }</span>
             <span class="sky-option__check" aria-hidden="true">✓</span>
           </button>`;
     })
